@@ -31,7 +31,7 @@ jobs:
   run-tests-ce:
     strategy:
       matrix:
-        tarantool-version: ["1.10", "2.10"]
+        tarantool-version: ["2.11"]
       fail-fast: false
     runs-on: ubuntu-20.04
     steps:

@@ -13,8 +13,7 @@ description = {
 }
 
 dependencies = {
-	'lua >= 5.1',
-	'checks >= 3.1.0',
+	'lua >= 5.1', -- actually tarantool >= 2.11
 }
 
 build = {
